@@ -1,5 +1,6 @@
 
 <link rel="stylesheet" href="wasathpp.css">
+<<<<<<< HEAD
 <footer class="main-footer bg-blue">
     <div class="container">
       <div class="pull-right hidden-xs">
@@ -7,12 +8,54 @@
       </div>
       <strong>ALMACEN LOS ALMENDROS</strong>
     </div>
+=======
+<footer class="main-footer bg-blue" style="padding: 30px 0; color: #fff; background: #003366;">
+  <div class="container">
+    <div class="row">
+      <!-- Información de la empresa -->
+      <div class="col-sm-4">
+        <h4>ALMACÉN LOS ALMENDROS</h4>
+        <p>Repuestos de segunda mano, confiables y a bajo costo.</p>
+        <p><i class="fa fa-map-marker"></i> Dirección: Calle Principal del municipio de Fundacion Magdalena</p>
+        <p><i class="fa fa-phone"></i> Teléfono: +57 3045800522</p>
+        <p><i class="fa fa-envelope"></i> Email: contacto@almendros.com</p>
+      </div>
+      <!-- Enlaces útiles -->
+      <div class="col-sm-4">
+        <h4>Enlaces útiles</h4>
+        <ul style="list-style: none; padding-left: 0;">
+          <li><a href="index.php" style="color: #fff;">Inicio</a></li>
+          <li><a href="sobrenosotros.php" style="color: #fff;">Sobre Nosotros</a></li>
+          <li><a href="contacto.php" style="color: #fff;">Contacto</a></li>
+          <li><a href="productos.php" style="color: #fff;">Productos</a></li>
+        </ul>
+      </div>
+
+
+
+
+<!--<footer class="main-footer bg-blue" style>
+    <div class="container">
+      <div class="pull-right hidden-xs">
+        <b></b>
+      </div>
+      <strong>ALMACEN LOS ALMENDROS</strong>
+      
+    </div>-->
+
+
+
+>>>>>>> 84bc49e (version 3)
    
 <!-- Cargar SDK de Facebook para JavaScript -->
 <div id="fb-root"></div>
       <script>
         window.fbAsyncInit = function() {
+<<<<<<< HEAD
           FB.init({
+=======
+          FB.init({2
+>>>>>>> 84bc49e (version 3)
             xfbml            : true,
             version          : 'v8.0'
           });
@@ -37,7 +80,11 @@
       </div>
       <body>
       <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+<<<<<<< HEAD
 <a href="https://api.whatsapp.com/send?phone=+51927630025&text=Hola%21%20necesito%20m%C3%A1s%20informaci%C3%B3n%20sobre%20Los%20Productos." class="float" target="_blank">
+=======
+<a href="https://api.whatsapp.com/send?phone=+573045800522&text=Hola%21%20necesito%20m%C3%A1s%20informaci%C3%B3n%20sobre%20Los%20Productos." class="float" target="_blank">
+>>>>>>> 84bc49e (version 3)
 <i class="fa fa-whatsapp my-float"></i>
 </a>
 </body>

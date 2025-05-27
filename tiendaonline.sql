@@ -1,4 +1,5 @@
 -- phpMyAdmin SQL Dump
+<<<<<<< HEAD
 -- version 4.8.5
 -- https://www.phpmyadmin.net/
 --
@@ -9,6 +10,17 @@
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 SET AUTOCOMMIT = 0;
+=======
+-- version 5.2.0
+-- https://www.phpmyadmin.net/
+--
+-- Servidor: 127.0.0.1
+-- Tiempo de generación: 27-05-2025 a las 21:18:39
+-- Versión del servidor: 10.4.25-MariaDB
+-- Versión de PHP: 7.4.30
+
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+>>>>>>> 84bc49e (version 3)
 START TRANSACTION;
 SET time_zone = "+00:00";
 
@@ -19,7 +31,11 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
+<<<<<<< HEAD
 -- Base de datos: `tiendaonline`
+=======
+-- Base de datos: `tienda`
+>>>>>>> 84bc49e (version 3)
 --
 
 -- --------------------------------------------------------
@@ -60,12 +76,22 @@ CREATE TABLE `category` (
 --
 
 INSERT INTO `category` (`id`, `name`, `cat_slug`) VALUES
+<<<<<<< HEAD
 (2, 'CPUS', 'desktop-pc'),
 (3, 'CELULARES', 'tablets'),
 (16, 'TECLADOS', 'TECLADOS'),
 (17, 'DISCO DURO', 'DISCO DURO'),
 (19, 'MONITOR', 'MONITOR'),
 (20, 'LAPTOPS', 'LAPTOPS');
+=======
+(2, 'MOTORES', 'MOTORES'),
+(3, 'BATERIA', 'BATERIA'),
+(16, 'FILTRO DE AIRE', 'TECLADOS'),
+(17, 'AMORTIGUADORES', 'AMORTIGUADORES'),
+(19, 'LLANTAS', 'LLANTAS'),
+(20, 'FRENOS', 'FRENOS'),
+(21, 'OTROS', 'OTROS');
+>>>>>>> 84bc49e (version 3)
 
 -- --------------------------------------------------------
 
@@ -103,13 +129,23 @@ CREATE TABLE `products` (
 --
 
 INSERT INTO `products` (`id`, `category_id`, `name`, `description`, `slug`, `price`, `photo`, `date_view`, `counter`) VALUES
+<<<<<<< HEAD
 (13, 20, 'LAPTOP ASUS VIVOBOOK 15 OLED K513EA-L12004T INTEL CORE I5 8GB RAM 512GB SSD 15.6\'\'', '<h2>La laptop K513EA-L12004T de Asus cuenta con un potente procesador Intel Core i5, 8GB de RAM, almacenamiento SSD de 512GB y un elegante y resistente chasis de aluminio</h2>\r\n', 'laptop-asus-vivobook-15-oled-k513ea-l12004t-intel-core-i5-8gb-ram-512gb-ssd-15-6', 2700, 'laptop-asus-vivobook-15-oled-k513ea-l12004t-intel-core-i5-8gb-ram-512gb-ssd-15-6.jpg', '2022-02-22', 8),
 (14, 20, 'LAPTOP ACER AN515-55-50U5 INTEL CORE I5 10300H 8GB 512GB 15.6\"', '<h2>Nueva laptop gamer marca Acer con procesador Intel Core i5, memoria RAM de 8GB, Disco duro 512GB, FHD, 144Hz nitro y LED IPS. Encuentra las mejores ofertas en laptops solo en Ripley.</h2>\r\n', 'laptop-acer-an515-55-50u5-intel-core-i5-10300h-8gb-512gb-15-6', 3700, 'laptop-acer-an515-55-50u5-intel-core-i5-10300h-8gb-512gb-15-6_1645289044.jpg', '2022-02-22', 5),
+=======
+(13, 20, 'LAPTOP ASUS VIVOBOOK 15 OLED K513EA-L12004T INTEL CORE I5 8GB RAM 512GB SSD 15.6\'\'', '<h2>La laptop K513EA-L12004T de Asus cuenta con un potente procesador Intel Core i5, 8GB de RAM, almacenamiento SSD de 512GB y un elegante y resistente chasis de aluminio</h2>\r\n', 'laptop-asus-vivobook-15-oled-k513ea-l12004t-intel-core-i5-8gb-ram-512gb-ssd-15-6', 2700, 'laptop-asus-vivobook-15-oled-k513ea-l12004t-intel-core-i5-8gb-ram-512gb-ssd-15-6.jpg', '2025-05-15', 2),
+(14, 20, 'LAPTOP ACER AN515-55-50U5 INTEL CORE I5 10300H 8GB 512GB 15.6\"', '<h2>Nueva laptop gamer marca Acer con procesador Intel Core i5, memoria RAM de 8GB, Disco duro 512GB, FHD, 144Hz nitro y LED IPS. Encuentra las mejores ofertas en laptops solo en Ripley.</h2>\r\n', 'laptop-acer-an515-55-50u5-intel-core-i5-10300h-8gb-512gb-15-6', 3700, 'laptop-acer-an515-55-50u5-intel-core-i5-10300h-8gb-512gb-15-6_1645289044.jpg', '2025-05-15', 1),
+>>>>>>> 84bc49e (version 3)
 (15, 20, 'LAPTOP LENOVO LEGION 5 INTEL CORE I7 8GB 1TB + 256GB GEFORCE GTX 1650 15.6\"', '<h2>La laptop Legion 5 de Lenovo combina toda la potencia de los procesadores Intel y las gr&aacute;ficas de NVIDIA con una bater&iacute;a de larga duraci&oacute;n y un dise&ntilde;o elegante</h2>\r\n', 'laptop-lenovo-legion-5-intel-core-i7-8gb-1tb-256gb-geforce-gtx-1650-15-6', 4000, 'laptop-lenovo-legion-5-intel-core-i7-8gb-1tb-256gb-geforce-gtx-1650-15-6.jpg', '2022-02-22', 1),
 (16, 20, 'MACBOOK AIR 13.3\" APPLE M1 256GB 8GB', '<h2>Disfruta de toda la potencia y elegancia de la nueva Macbook Air, equipada con el poderoso Chip M1, el primero de una estirpe de procesadores dise&ntilde;ados espec&iacute;ficamente para tus productos Appl</h2>\r\n', 'macbook-air-13-3-apple-m1-256gb-8gb', 4500, 'macbook-air-13-3-apple-m1-256gb-8gb.jpg', '2022-02-19', 1),
 (17, 20, 'LAPTOP LENOVO IDEAPAD 5I INTEL CORE I7-1165G7 16GB 256GB SSD 15.6\"', '<h2>Nueva Lenovo IdeaPad 5i, con procesador Intel core de 11va generaci&oacute;n, Windows 10 Home - Espa&ntilde;ol, tarjeta gr&aacute;fica Intel Iris Xe Graphics (Integrada) y pantalla IPS Antireflejo. Encuentra en Ripley las mejores ofertas en laptops.</h2>\r\n', 'laptop-lenovo-ideapad-5i-intel-core-i7-1165g7-16gb-256gb-ssd-15-6', 3400, 'laptop-lenovo-ideapad-5i-intel-core-i7-1165g7-16gb-256gb-ssd-15-6_1645289380.jpg', '0000-00-00', 0),
 (18, 20, 'LAPTOP ASUS X415 X415EA-EB112T 8GB DDR4 256GB SSD 14\'\'', '<h2>Laptop X415EA-EB112T de Asus. Procesador Intel&reg; Core i3-1115G4. Memoria RAM de 8GB. 256GB de almacenamiento en estado s&oacute;lido. &iexcl;Adqui&eacute;rela ya en Ripley.com!</h2>\r\n', 'laptop-asus-x415-x415ea-eb112t-8gb-ddr4-256gb-ssd-14', 1700, 'laptop-asus-x415-x415ea-eb112t-8gb-ddr4-256gb-ssd-14.jpg', '2022-02-19', 2),
+<<<<<<< HEAD
 (19, 20, 'LAPTOP ASUS FX516PC-HN004T INTEL CORE I7 16GB RAM 512GB SSD 15.6\'\'', '<h2>Si buscas una laptop compacta, potente y con un exclusivo dise&ntilde;o, la laptop FX516PC-HN004T es perfecta para ti</h2>\r\n', 'laptop-asus-fx516pc-hn004t-intel-core-i7-16gb-ram-512gb-ssd-15-6', 5000, 'laptop-asus-fx516pc-hn004t-intel-core-i7-16gb-ram-512gb-ssd-15-6.jpg', '2022-02-22', 2);
+=======
+(19, 20, 'LAPTOP ASUS FX516PC-HN004T INTEL CORE I7 16GB RAM 512GB SSD 15.6\'\'', '<h2>Si buscas una laptop compacta, potente y con un exclusivo dise&ntilde;o, la laptop FX516PC-HN004T es perfecta para ti</h2>\r\n', 'laptop-asus-fx516pc-hn004t-intel-core-i7-16gb-ram-512gb-ssd-15-6', 5000, 'laptop-asus-fx516pc-hn004t-intel-core-i7-16gb-ram-512gb-ssd-15-6.jpg', '2022-02-22', 2),
+(20, 21, 'Bujia 12V', '<p>Dise&ntilde;adas para los carros nuevos&nbsp;</p>\r\n', 'bujia-12v', 72000, 'bujia-12v_1748365235.jpg', '2025-05-27', 3);
+>>>>>>> 84bc49e (version 3)
 
 -- --------------------------------------------------------
 
@@ -152,7 +188,12 @@ CREATE TABLE `users` (
 
 INSERT INTO `users` (`id`, `email`, `password`, `type`, `firstname`, `lastname`, `address`, `contact_info`, `photo`, `status`, `activate_code`, `reset_code`, `created_on`) VALUES
 (1, 'admin@gmail.com', '$2y$10$VZUxZl4MAEC0vZSH2tH4fOgQ5mNIfergHCpq4FtHTB05RUazH5hiu', 1, 'Tarea', 'Completo', '', '', 'tarea.png', 1, '', '', '2018-05-01'),
+<<<<<<< HEAD
 (13, 'joel@gmail.com', '$2y$10$M566C0GZvd8pq1UQ/4XzMOx59isKq.3qvVWkadyeJftvlwbtysIMW', 0, 'Joel', 'Tarea', 'Tarea', '876745653', 'tarea.png', 1, '', '', '2022-02-19');
+=======
+(13, 'joel@gmail.com', '$2y$10$M566C0GZvd8pq1UQ/4XzMOx59isKq.3qvVWkadyeJftvlwbtysIMW', 0, 'Joel', 'Tarea', 'Tarea', '876745653', 'tarea.png', 1, '', '', '2022-02-19'),
+(14, 'luisj@gmail.com', '$2y$10$6tvNu37hS01yc7QfVwbKuOEs.K6VLb/LPkkeStssf0AMmOXluEB.6', 0, 'Luis', 'Castellanos', '', '', 'Captura de pantalla 2023-05-30 225328.png', 1, '', 'VIt6UE4i9bdPhpc', '2025-05-15');
+>>>>>>> 84bc49e (version 3)
 
 --
 -- Índices para tablas volcadas
@@ -202,13 +243,21 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT de la tabla `cart`
 --
 ALTER TABLE `cart`
+<<<<<<< HEAD
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
+=======
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
+>>>>>>> 84bc49e (version 3)
 
 --
 -- AUTO_INCREMENT de la tabla `category`
 --
 ALTER TABLE `category`
+<<<<<<< HEAD
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=21;
+=======
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=22;
+>>>>>>> 84bc49e (version 3)
 
 --
 -- AUTO_INCREMENT de la tabla `details`
@@ -220,7 +269,11 @@ ALTER TABLE `details`
 -- AUTO_INCREMENT de la tabla `products`
 --
 ALTER TABLE `products`
+<<<<<<< HEAD
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=20;
+=======
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=21;
+>>>>>>> 84bc49e (version 3)
 
 --
 -- AUTO_INCREMENT de la tabla `sales`
@@ -232,7 +285,11 @@ ALTER TABLE `sales`
 -- AUTO_INCREMENT de la tabla `users`
 --
 ALTER TABLE `users`
+<<<<<<< HEAD
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=14;
+=======
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=15;
+>>>>>>> 84bc49e (version 3)
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

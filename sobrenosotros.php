@@ -28,6 +28,7 @@
 		                  <li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>
 		                  <li data-target="#carousel-example-generic" data-slide-to="1" class=""></li>
 		                  <li data-target="#carousel-example-generic" data-slide-to="2" class=""></li>
+<<<<<<< HEAD
 		                </ol>
 		                <div class="carousel-inner">
 		                  <div class="item active">
@@ -38,6 +39,23 @@
 		                  </div>
 		                  <div class="item">
 		                    <img src="images/sobre1.jpeg" alt="Third slide">
+=======
+						  <li data-target="#carousel-example-generic" data-slide-to="3" class=""></li>
+		                </ol>
+		                <div class="carousel-inner">
+		                  <div class="item active">
+		                    <img src="images/piston.jpg" alt="First slide">
+		                  </div>
+		                  <div class="item">
+		                    <img src="images/amortiguador.jpg" alt="Second slide">
+		                  </div>
+		                  <div class="item">
+		                    <img src="images/freno.jpg" alt="Third slide">
+							</div>
+							<div class="item">
+		                    <img src="images/filtros-870x471.jpg" alt="fourth slide">
+		                  
+>>>>>>> 84bc49e (version 3)
 		                  </div>
 						</div>
 						
@@ -50,8 +68,18 @@
 		            </div>
                     <DIV ALIGN="center">
                     <body>
+<<<<<<< HEAD
                        <h3 style="color:blue; font-weight: bold;">CONSULTOR Y CONSTRUCTOR DE TECNOLOGIAS DE INFORMACION "Tarea Completo"</h3>
                        <h4>Somos una empresa de servicios informáticos y soluciones, ofrecemos productos y servicios atendiendo las necesidades de cada cliente y abarcando desde lo más básico hasta avanzado. Siempre de calidad a precio regalado</h4>
+=======
+                       <h3 style="color:negro; font-weight: bold; ">ALMACEN DE REPUESTO LOS ALMENDRO</h3>
+                       <h5 style="text-align: justify">Somos un almacén especializado en repuestos de segunda mano, confiables y a bajo costo.
+					Ofrecemos soluciones prácticas y económicas para quienes buscan mantener en funcionamiento sus vehículos, maquinaria o equipos sin gastar de más.
+					Contamos con un amplio inventario de repuestos usados en buen estado, cuidadosamente seleccionados y probados para asegurar su funcionamiento.
+
+					Atendemos las necesidades de cada cliente, desde lo más básico hasta componentes más complejos, siempre con atención personalizada y asesoría honesta.
+					Calidad garantizada a precio justo</h5>
+>>>>>>> 84bc49e (version 3)
 
                     </body></DIV>
 		       		<?php
